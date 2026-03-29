@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: CloudDrive storage support, this is Lisa. How can I help?\nCustomer: Hi, I'd like to upgrade my plan from 200GB to the 2TB plan.\nAgent: Great choice! I can help with that. Can I pull up your account with your email?\nCustomer: Sure, it's mark.chen@icloud.com.\nAgent: Got it Mark. You're currently on the 200GB plan at $2.99 per month. The 2TB plan is $9.99 per month. Would you like to upgrade effective today?\nCustomer: Yes please. Will my current files be affected?\nAgent: Not at all — your existing files stay exactly as they are and you'll immediately have 2TB of space available once the upgrade is processed.\nCustomer: Perfect. And will I be charged the full amount today or prorated?\nAgent: You'll be charged a prorated amount today for the rest of this billing cycle — about $5.33 since there are 16 days left in the month. Then the full $9.99 starting February 1st.\nCustomer: That makes sense. Please go ahead.\nAgent: Upgrading now. Done! You're on the 2TB plan. You should see the extra storage in your app within a few minutes.\nCustomer: Brilliant. That was easy.\nAgent: Glad to help! Is there anything else I can assist you with?\nCustomer: No, that's everything. Thanks Lisa.\nAgent: Enjoy the extra space!",
+  "metadata": {
+    "duration": 112,
+    "agent_id": "AGT-0044",
+    "customer_id": "CUST-7734",
+    "call_date": "2024-01-16"
+  }
+}

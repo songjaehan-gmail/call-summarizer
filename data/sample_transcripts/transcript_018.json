@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: EduLearn platform support, this is Sandra.\nCustomer: I purchased a course bundle three days ago for $199 and none of the courses are unlocking. I just get a loading spinner.\nAgent: I'm sorry about that — that's definitely not supposed to happen. Let me look at your account. What's your username?\nCustomer: It's patel_ravi_88.\nAgent: I see your account and the bundle purchase on January 13th. The payment went through but it looks like the course entitlements didn't sync properly. This is a known issue we've been working on.\nCustomer: Known issue? Why wasn't it fixed before I bought it?\nAgent: That's a fair question and I apologize — the issue was intermittent and we didn't catch it in time. I'm manually triggering the entitlement sync right now.\nCustomer: How long will this take?\nAgent: The sync typically completes in 2-3 minutes. Can you stay on the line and try refreshing the app after I run it?\nCustomer: Sure.\nAgent: Okay the sync is complete. Can you try now?\nCustomer: Logging in... yes! All five courses are showing. I can open them.\nAgent: Excellent! I'm glad that worked. I'm also adding a 30-day extension to all five courses as an apology for the three days you lost access.\nCustomer: Oh, that's a nice gesture. Thank you.\nAgent: Absolutely. Is everything looking good?\nCustomer: Yes, it all looks great. Thanks for staying on the line with me.\nAgent: Of course. Enjoy the courses!",
+  "metadata": {
+    "duration": 203,
+    "agent_id": "AGT-0057",
+    "customer_id": "CUST-6643",
+    "call_date": "2024-01-16"
+  }
+}

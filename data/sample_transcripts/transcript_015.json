@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: SecureHome insurance claims, this is Tom.\nCustomer: I filed a claim two weeks ago for water damage in my basement and I haven't heard anything. I've called three times already.\nAgent: I apologize for the lack of communication. That's not acceptable and I want to fix this right now. Can I get your claim number?\nCustomer: CLM-2024-00441.\nAgent: I have it. The claim was filed January 2nd for basement water damage estimated at $8,400. I can see two previous calls but no follow-up actions were taken. I sincerely apologize.\nCustomer: My basement is still damaged. I can't start repairs because I don't know if you're covering it.\nAgent: Completely understood. I'm escalating this to a senior adjuster right now and marking it urgent. You will receive a call from an adjuster today — within 4 hours — with a coverage decision.\nCustomer: I was told that before.\nAgent: I understand why you don't trust that promise. I'm giving you my direct extension — T-4421 — and if you don't hear back within 4 hours, call me directly and I will personally follow up with the adjuster team.\nCustomer: Okay. What's the likelihood this is covered?\nAgent: I can't make a coverage determination, but looking at your policy, you have water backup coverage up to $15,000, so the $8,400 estimate should fall within that. The adjuster will confirm.\nCustomer: Fine. I'll wait for the call. But if I don't hear back I'm escalating to your complaints department.\nAgent: That is completely fair. I have documented everything in your file including today's call and my commitment. You will hear back today.\nCustomer: Okay. Goodbye.\nAgent: Thank you for your patience. We will make this right.",
+  "metadata": {
+    "duration": 274,
+    "agent_id": "AGT-0018",
+    "customer_id": "CUST-8823",
+    "call_date": "2024-01-16"
+  }
+}

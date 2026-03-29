@@ -1,0 +1,28 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Whisper model cache
+~/.cache/whisper/
+
+# Streamlit
+.streamlit/
+
+# Data — exclude user uploads, keep samples
+data/uploads/
+*.m4a
+*.ogg
+*.flac
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: GreenPower utilities, this is Raj. How can I assist you?\nCustomer: My bill this month is $340. That's double what I normally pay. Nothing has changed at my house.\nAgent: I can see why that would be alarming. Let me check your usage data. Can I get your account number?\nCustomer: 88-44-2291.\nAgent: Thank you. Looking at your meter readings — your usage jumped from 820 kilowatt-hours last month to 1,640 this month. That is a significant increase.\nCustomer: That's impossible. I was out of town for two weeks in December.\nAgent: That's very helpful context. A doubling of usage while you were away does suggest either a meter read error or possibly an appliance malfunction like a water heater stuck in heating mode. I'm scheduling a meter inspection for the next available slot — January 19th between 8 AM and noon. Does that work?\nCustomer: Yes that works. Do I still have to pay this bill while we investigate?\nAgent: I can extend your payment due date by 30 days at no penalty while we complete the inspection. If we confirm a meter error, the bill will be corrected and you'll only owe your normal amount.\nCustomer: Okay. And what if it's not a meter error?\nAgent: We'll work with you on a payment arrangement. You won't be charged any late fees during the investigation period regardless of outcome.\nCustomer: Alright, that's fair. Thank you.\nAgent: You'll get a confirmation text for the January 19th appointment. Have a good day.",
+  "metadata": {
+    "duration": 241,
+    "agent_id": "AGT-0047",
+    "customer_id": "CUST-7729",
+    "call_date": "2024-01-16"
+  }
+}

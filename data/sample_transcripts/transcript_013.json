@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: NetConnect ISP support, this is Brian.\nCustomer: My internet has been out since yesterday evening. I work from home and this is completely unacceptable. I've already restarted the router four times.\nAgent: I understand how disruptive that is, especially working from home. Let me run a line diagnostic right now. Can I get your account number or address?\nCustomer: 14 Maple Drive, account number NCT-8812-44.\nAgent: Running the diagnostic now. I'm seeing a signal issue on the line coming into your home — it's not your router. There's actually an outage affecting your neighborhood block. Our technicians are already on site.\nCustomer: How long has this been going on? Why wasn't I notified?\nAgent: The outage started at 6:42 PM yesterday. I sincerely apologize that you weren't notified — you should have received a text alert and clearly didn't. I'm looking into why that happened on our end.\nCustomer: So what's the ETA?\nAgent: Current estimate is full restoration by 3 PM today. I'll set up an automated text alert so you're notified the moment service is restored.\nCustomer: What about compensation? I've lost a full day of work.\nAgent: I'm crediting your account for 2 days of service immediately — that's about $6.60. I know that doesn't fully compensate for the lost productivity, but it's what I can do right now.\nCustomer: That's barely anything for losing a whole work day.\nAgent: I hear you and I agree it's not proportional. I can escalate to our customer retention team who can offer additional compensation — would you like that?\nCustomer: Yes, please escalate it.\nAgent: Done. You'll get a call from retention within 2 hours. The text alert for restoration is set up. Is there anything else?\nCustomer: Just fix the internet.\nAgent: Our crew is on it. Thank you for your patience.",
+  "metadata": {
+    "duration": 289,
+    "agent_id": "AGT-0051",
+    "customer_id": "CUST-2298",
+    "call_date": "2024-01-16"
+  }
+}

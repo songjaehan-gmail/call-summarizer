@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: AutoDrive roadside assistance, this is Derek.\nCustomer: I'm stranded on Highway 94 westbound near mile marker 218. My tire blew out and I have a flat. I have my kids in the car.\nAgent: I'm on it right now. Are you and your children safe and out of traffic?\nCustomer: We're on the shoulder. I have my hazards on.\nAgent: Good. Stay in the car with your seatbelts on — it's safer than standing outside. I'm dispatching a service vehicle to your location right now. Your membership covers a tire change. The nearest truck is about 22 minutes away.\nCustomer: Okay 22 minutes. It's cold out here.\nAgent: I understand, keep the engine running for heat. The driver's name is Marco, truck number RT-4429, and you'll get a text with his live location so you can track him coming to you.\nCustomer: Thank you. What if I don't have a spare?\nAgent: If there's no spare, Marco can tow you to the nearest tire shop — there's one 4 miles from your location. That's also covered under your membership.\nCustomer: We do have a spare in the trunk I think.\nAgent: Perfect. Marco will handle the full swap. Is there anything else you need while you wait?\nCustomer: No, just get him here quickly. My kids are scared.\nAgent: He's on his way. You did the right thing calling us. The text with tracking is going out right now.\nCustomer: Thank you Derek.\nAgent: Stay safe. Marco will be there shortly.",
+  "metadata": {
+    "duration": 187,
+    "agent_id": "AGT-0092",
+    "customer_id": "CUST-5512",
+    "call_date": "2024-01-16"
+  }
+}

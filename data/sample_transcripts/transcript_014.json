@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: FreshBox grocery delivery, this is Amara. How can I help?\nCustomer: My delivery this morning was missing half the items I ordered. I ordered 18 things and only got 11.\nAgent: I'm so sorry about that. Missing items is really frustrating especially when you're counting on them. Can I pull up your order?\nCustomer: Yes, order number FB-20240116-9921.\nAgent: I have it here. I can see the full order. Which items are missing?\nCustomer: The chicken breast, Greek yogurt, two bags of apples, the pasta, olive oil, and the orange juice.\nAgent: Let me check each one. The chicken breast and olive oil show as picked but the others show a picker note about being out of stock — but there's no substitution and you weren't notified. That's our error.\nCustomer: I have a family dinner tonight and I was counting on that chicken.\nAgent: I completely understand. I have two options: I can redeliver the available items — the chicken and olive oil — within 2 hours today, and I'll refund the out-of-stock items automatically. Or I can refund everything that's missing right now and you can reorder.\nCustomer: Please redeliver the chicken and olive oil today and refund the rest.\nAgent: Done. Redelivery is scheduled for between 1 and 3 PM today. Refund of $24.80 for the out-of-stock items will hit your account in 2-3 business days. I'm also adding a $10 credit for the inconvenience.\nCustomer: Thank you. The 10 dollar credit is appreciated.\nAgent: Of course. I hope your dinner goes well! Is there anything else?\nCustomer: No, that's all. Thanks Amara.\nAgent: My pleasure. Have a great evening!",
+  "metadata": {
+    "duration": 231,
+    "agent_id": "AGT-0066",
+    "customer_id": "CUST-1145",
+    "call_date": "2024-01-16"
+  }
+}

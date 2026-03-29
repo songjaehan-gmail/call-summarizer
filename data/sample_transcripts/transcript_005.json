@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: Thank you for calling First National Bank fraud department, this is Kevin. How can I help you?\nCustomer: Hi, I just got an alert on my phone about a $340 charge at a store in Miami. I've never been to Miami.\nAgent: I understand your concern and I'm glad you called right away. Let me pull up your account. Can I verify your name and last four digits of your card?\nCustomer: Sarah Mitchell, card ending in 7732.\nAgent: Thank you Sarah. I can see that charge — it was made 20 minutes ago at an electronics store in Miami. I'm also seeing two other charges from this morning: $89 at a gas station and $210 at a clothing retailer, both also in Miami.\nCustomer: I didn't make any of those. My card is right here in my wallet.\nAgent: This is clearly fraudulent activity. I'm blocking your card right now to prevent any further charges. All three transactions will be disputed and credited back to your account within 3-5 business days. I'm also ordering you a new card with a new number — it'll arrive in 2 business days.\nCustomer: Will I be liable for any of these charges?\nAgent: No, you're fully protected under our zero liability policy. You won't pay a single cent for these unauthorized charges.\nCustomer: Thank goodness. Thank you so much Kevin.\nAgent: Of course. I'm also flagging your account for enhanced monitoring for the next 90 days. Is there anything else I can help you with?\nCustomer: No, that covers everything. You handled this so quickly, I really appreciate it.\nAgent: Happy to help protect your account. Have a safe day Sarah.",
+  "metadata": {
+    "duration": 215,
+    "agent_id": "AGT-0055",
+    "customer_id": "CUST-3312",
+    "call_date": "2024-01-16"
+  }
+}

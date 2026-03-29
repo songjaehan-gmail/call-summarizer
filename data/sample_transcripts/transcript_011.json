@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: QuickShip delivery support, this is Terrence.\nCustomer: My package arrived today completely smashed. It's a birthday gift for my daughter and her birthday is tomorrow.\nAgent: Oh no, I'm really sorry about that. A damaged package is always frustrating but especially with a time-sensitive gift. Can I get your tracking number?\nCustomer: QS-8841-229934.\nAgent: I see the delivery from this morning. Can you describe the damage?\nCustomer: The box is totally crushed on one side. Whatever is inside is definitely broken — I can hear pieces rattling.\nAgent: I'm so sorry. I'm initiating a damage claim right now. For tomorrow's birthday — I want to make sure your daughter isn't disappointed. What was the item, if you don't mind me asking?\nCustomer: It was a ceramic jewelry box, about $65.\nAgent: I can do two things. First, I'm going to refund the full purchase price including shipping — $74 total — back to your original payment method. Second, if you can get to a store today, I can issue you an immediate $80 store credit to replace it, which gives you a little extra to find something else in time.\nCustomer: The store credit actually helps a lot. Can I use it anywhere?\nAgent: It's valid at any of our partner retailers — I'll text you the list right now along with the credit code.\nCustomer: Thank you, you really came through for me.\nAgent: Happy to help. I hope your daughter has a wonderful birthday. Is there anything else?\nCustomer: No, that's perfect. Thank you Terrence.\nAgent: You're very welcome. Take care!",
+  "metadata": {
+    "duration": 219,
+    "agent_id": "AGT-0033",
+    "customer_id": "CUST-9918",
+    "call_date": "2024-01-16"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: FitLife gym member services, this is Carla.\nCustomer: I need to cancel my membership. I've been trying to cancel online for two weeks and the button literally doesn't work.\nAgent: I'm sorry to hear that. I can absolutely help you cancel right now over the phone. Can I get your membership number or the email on your account?\nCustomer: The email is nina.brooks@outlook.com.\nAgent: Found you. Your membership is currently month-to-month. I can process the cancellation effective today. You'll have access through the end of the current billing period which is January 31st.\nCustomer: Okay. And I won't be charged after that?\nAgent: Correct — no further charges after January 31st. I'm processing it now. Can I ask what's driving your decision? We have a pause option if life is just busy right now.\nCustomer: No, I moved across town and there's no location near me anymore.\nAgent: That makes sense. I'll note that as the reason. Your cancellation confirmation number is CXL-FIT-44821 and you'll get an email confirmation within 10 minutes. Is there anything else?\nCustomer: That's all. Honestly the online issue should be fixed — I wasted two weeks on that.\nAgent: You're completely right and I apologize for that friction. I'm flagging the online cancellation bug to our tech team right now with your account as an example. Thank you for letting us know.\nCustomer: Okay, thanks.\nAgent: Take care and good luck with everything.",
+  "metadata": {
+    "duration": 178,
+    "agent_id": "AGT-0029",
+    "customer_id": "CUST-3387",
+    "call_date": "2024-01-16"
+  }
+}

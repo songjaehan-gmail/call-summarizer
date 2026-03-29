@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: ProSoft support, this is Aaron. What can I help you with?\nCustomer: I want to cancel my subscription. I've been charged for three months and I cancelled back in October.\nAgent: I'm sorry to hear about that. Let me look into this. What's your account email?\nCustomer: It's james.ford@gmail.com.\nAgent: I found your account. I can see a cancellation request was submitted October 15th but it shows it wasn't fully processed — the billing continued. I sincerely apologize for that.\nCustomer: That's three months of charges I didn't authorize. That's $147.\nAgent: You're absolutely right and I'm going to refund all three months immediately. The $147 will be back on your card within 5 business days. I'm also fully cancelling your subscription right now with a confirmed cancellation ID.\nCustomer: Why wasn't it cancelled the first time?\nAgent: There was a system error during our October migration. We've since fixed it but unfortunately some requests like yours fell through. I understand that's not acceptable and I'm truly sorry.\nCustomer: Fine. As long as I get the refund and it doesn't happen again.\nAgent: I can confirm the cancellation ID is CXL-20240116-8821. You'll receive a cancellation confirmation and refund notification by email. Is there anything else?\nCustomer: No. Just make sure this is done properly this time.\nAgent: It is done. Thank you for your patience and again I'm very sorry for the inconvenience.",
+  "metadata": {
+    "duration": 194,
+    "agent_id": "AGT-0022",
+    "customer_id": "CUST-5571",
+    "call_date": "2024-01-16"
+  }
+}

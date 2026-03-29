@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: Good afternoon, BillingSupport, this is Marcus. How can I assist you?\nCustomer: Yeah, I got a charge on my account that I didn't authorize. $89.99 from last Tuesday. What is that?\nAgent: I can help you look into that. Can I get your account email or phone number?\nCustomer: It's 555-0198.\nAgent: Thank you. I see the charge here. That's for the annual subscription renewal for our Premium plan.\nCustomer: I didn't agree to any renewal. I thought I cancelled that.\nAgent: I'm seeing in the system that the cancellation request was submitted but it shows it wasn't fully processed before the renewal date. I apologize for the confusion.\nCustomer: So you're going to refund me?\nAgent: I can escalate this to our billing department for review. It typically takes 3-5 business days.\nCustomer: That's not good enough. I need this resolved today.\nAgent: I understand your frustration. Unfortunately I don't have the authorization to issue refunds directly, I can only escalate.\nCustomer: Can I speak to a supervisor then?\nAgent: Supervisors are currently unavailable. I can have one call you back within 24 hours.\nCustomer: This is unacceptable. I've been a customer for 5 years and this is how you treat me?\nAgent: I completely understand and I'm sorry. I will make sure this is flagged as urgent. You should receive a callback by tomorrow morning.\nCustomer: Fine. But if I don't hear back I'm disputing this with my bank.\nAgent: I understand. I've flagged the account as urgent priority. Is there anything else?\nCustomer: No. Goodbye.\nAgent: Thank you for your patience. Have a good day.",
+  "metadata": {
+    "duration": 183,
+    "agent_id": "AGT-0017",
+    "customer_id": "CUST-7743",
+    "call_date": "2024-01-15"
+  }
+}

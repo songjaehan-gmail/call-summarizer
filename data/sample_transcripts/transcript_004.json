@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: Hello, MedCare Patient Services, this is Daniel.\nCustomer: Hi, I need to reschedule my appointment. It's on January 20th with Dr. Hoffman.\nAgent: Sure, I can help with that. May I have your date of birth to pull up your record?\nCustomer: March 12, 1985.\nAgent: Got it. I see your appointment. What date were you hoping to reschedule to?\nCustomer: Something in the first week of February if possible.\nAgent: Let me check availability. Dr. Hoffman has openings on February 4th at 2 PM or February 6th at 10 AM. Which works better?\nCustomer: February 6th at 10 AM works.\nAgent: Perfect, I've rescheduled that for you. You'll get a confirmation text and a reminder 24 hours before. Is there anything else?\nCustomer: No, that's all. Thank you.\nAgent: You're welcome. Have a great day!",
+  "metadata": {
+    "duration": 68,
+    "agent_id": "AGT-0031",
+    "customer_id": "CUST-2241",
+    "call_date": "2024-01-15"
+  }
+}

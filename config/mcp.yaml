@@ -1,0 +1,34 @@
+# MCP (Model Control Plane) configuration
+# Controls model selection, routing, and fallback behavior
+
+models:
+  summarization:
+    primary: claude-sonnet-4-6
+    fallback: claude-haiku-4-5-20251001
+    max_tokens: 1024
+    temperature: 0.3
+
+  qa_scoring:
+    primary: claude-haiku-4-5-20251001
+    fallback: claude-haiku-4-5-20251001
+    max_tokens: 1024
+    temperature: 0.2
+
+routing:
+  # If primary model fails, retry with fallback before marking as error
+  retry_on_fallback: true
+  max_retries: 2
+
+  # Route long transcripts (>4000 tokens) to more capable model
+  long_transcript_threshold_chars: 12000
+  long_transcript_model: claude-sonnet-4-6
+
+transcription:
+  backend: whisper  # whisper | deepgram
+  whisper_model_size: base  # tiny | base | small | medium | large
+  language: en
+
+cost_controls:
+  # Truncate transcripts longer than this to avoid runaway costs
+  max_transcript_chars: 32000
+  log_token_usage: true

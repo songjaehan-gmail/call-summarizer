@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: LuxStay hotel reservations, this is Priscilla. How may I help you?\nCustomer: I checked out this morning from your downtown property and I am very unhappy. The room had a broken heater the entire stay and nobody fixed it despite three calls to the front desk.\nAgent: I'm so sorry to hear that. That is absolutely not the experience we want for our guests. Can I get your reservation number?\nCustomer: It's LSR-20240114-442.\nAgent: I have your stay here — three nights from January 13th through this morning. I can see the maintenance requests were logged but I'm showing no resolution notes. That's a clear failure on our part.\nCustomer: I paid $420 per night. Three nights in a freezing room.\nAgent: I completely understand your frustration and you deserve a full resolution. I'm going to refund one full night's stay — $420 — back to your card within 3 business days. I'm also issuing you a complimentary two-night stay certificate for any of our properties, valid for one year.\nCustomer: I appreciate that but I want to make sure this is logged as a complaint so it doesn't happen to the next guest.\nAgent: Absolutely. I'm escalating this to the general manager of that property with a formal complaint notation. You'll receive a written response from management within 48 hours.\nCustomer: Good. Thank you for at least handling this properly.\nAgent: I'm truly sorry for the uncomfortable stay. Is there anything else I can do for you today?\nCustomer: No, that'll do it.\nAgent: Thank you for bringing this to our attention. We hope to welcome you back under much better circumstances.",
+  "metadata": {
+    "duration": 253,
+    "agent_id": "AGT-0074",
+    "customer_id": "CUST-4421",
+    "call_date": "2024-01-16"
+  }
+}

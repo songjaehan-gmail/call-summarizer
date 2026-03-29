@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: SkyAir customer service, this is Diane. How may I assist you today?\nCustomer: Hi, my flight tomorrow morning from Chicago to New York was just cancelled. I got a text 20 minutes ago. I have a really important meeting at 9 AM.\nAgent: I'm so sorry about that cancellation. The flight was affected by a ground crew shortage at O'Hare. Let me look at your booking. What's your confirmation number?\nCustomer: It's SKY-449821.\nAgent: Got it. I can see you're booked on the 7 AM flight. I have a few options for you. There's a 5:30 AM flight tomorrow that still has seats, which would get you in by 8:15 AM. Alternatively, I can book you on a 6 PM flight tonight which arrives at 9:30 PM — you'd be there well ahead of your meeting.\nCustomer: The 6 PM tonight actually works better. Can you book that?\nAgent: Absolutely. I'm moving you over right now at no charge, and I'm upgrading you to business class as compensation for the inconvenience. You'll also receive a $150 travel voucher by email within the hour.\nCustomer: Wow, business class — thank you, I didn't expect that.\nAgent: It's the least we can do. You'll get a new boarding pass by email in about 5 minutes. Check-in opens at 4 PM for that flight.\nCustomer: Perfect. You've really saved me here.\nAgent: We appreciate your loyalty. Is there anything else I can help you with?\nCustomer: No, that's wonderful. Thank you Diane.\nAgent: Safe travels!",
+  "metadata": {
+    "duration": 228,
+    "agent_id": "AGT-0061",
+    "customer_id": "CUST-8834",
+    "call_date": "2024-01-16"
+  }
+}

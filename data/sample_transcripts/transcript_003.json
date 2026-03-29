@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: Thank you for calling RetailHelp, this is Priya. What can I do for you today?\nCustomer: Hi, I ordered a laptop two weeks ago and it still hasn't arrived. My order number is ORD-558821.\nAgent: I'm really sorry to hear that. Let me check on that order for you right now. I can see order ORD-558821 — it shows the package was shipped on January 3rd via standard shipping. The estimated delivery was January 8th.\nCustomer: It's January 15th. That's a week late.\nAgent: You're absolutely right, and I sincerely apologize for this delay. Let me check the carrier tracking. The carrier's system shows the package was last scanned at a distribution center in Phoenix on January 5th. There's been no movement since then, which strongly suggests the package has been lost in transit.\nCustomer: Lost? So what happens now?\nAgent: I want to make this right for you. I have two options: I can reship your laptop with expedited 2-day shipping at no charge and it would arrive by January 17th, or I can issue a full refund back to your original payment method within 2-3 business days. Which would you prefer?\nCustomer: Can I get the replacement? I really need the laptop for work.\nAgent: Absolutely. I'm processing the replacement right now with 2-day expedited shipping. You'll receive a new order confirmation and tracking number by email within the next 30 minutes. I'm also adding a $25 store credit to your account for the inconvenience.\nCustomer: Wow, thank you! That's more than I expected.\nAgent: You've been very patient and you deserve it. Is there anything else I can help you with?\nCustomer: No, that's perfect. You've been amazing.\nAgent: Thank you for your understanding. Your new tracking number will arrive shortly. Take care!",
+  "metadata": {
+    "duration": 198,
+    "agent_id": "AGT-0089",
+    "customer_id": "CUST-9921",
+    "call_date": "2024-01-15"
+  }
+}

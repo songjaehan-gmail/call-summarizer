@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: Sunrise Health billing, this is Monica. How can I help you?\nCustomer: I got a bill for $1,200 for a visit in November. My insurance should have covered most of that. I've never paid more than $50 for a visit.\nAgent: I understand your concern. Let me pull up your account. Can I get your date of birth and member ID?\nCustomer: Date of birth is July 9th, 1979. Member ID is HLT-332-8812.\nAgent: Thank you. I see the November 14th visit. The bill shows your insurance denied the claim because the referring physician wasn't in-network. However, your primary care doctor is in-network, so this may be an error on the insurance side.\nCustomer: I didn't even choose the specialist — my doctor referred me.\nAgent: That's exactly what we need to flag. I'm going to submit a claim resubmission with documentation showing it was a direct referral from your in-network PCP. This typically takes 15-21 business days to process. In the meantime, I'm putting a hold on your bill so it won't go to collections.\nCustomer: What if the insurance still denies it?\nAgent: If that happens, we have a financial assistance team that can work out a payment plan. But based on what I'm seeing, this resubmission should go through. I'll send you an email confirmation of everything we've discussed today.\nCustomer: Okay. I just don't want this affecting my credit.\nAgent: It won't — the hold protects you fully while the resubmission is in process. Is there anything else I can help you with?\nCustomer: No, thank you for explaining this clearly.\nAgent: Of course. We'll be in touch within 21 days with an update.",
+  "metadata": {
+    "duration": 267,
+    "agent_id": "AGT-0038",
+    "customer_id": "CUST-6612",
+    "call_date": "2024-01-16"
+  }
+}

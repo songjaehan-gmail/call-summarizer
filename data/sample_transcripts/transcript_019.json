@@ -1,0 +1,9 @@
+{
+  "transcript": "Agent: PetCare pharmacy, this is Olivia. How can I help you today?\nCustomer: I need to get my dog's medication refilled. He takes Vetmedin 5mg twice a day.\nAgent: Of course. Can I get the pet owner's name and your account number?\nCustomer: Linda Vasquez, account VET-3312-88.\nAgent: Found you. I see the last fill was November 28th for a 90-day supply of Vetmedin 5mg. That would put the refill due around late February.\nCustomer: He's been needing an extra half pill some days per vet instructions, so we ran out faster.\nAgent: That makes sense. I'll need a vet authorization since it's outside the standard refill window. Do you have your vet's contact info?\nCustomer: It's Riverside Animal Hospital, 555-0177.\nAgent: I'll send them a refill authorization request right now. They typically respond within 2-4 hours. Once approved, I can have it ready for same-day pickup or ship it with overnight delivery.\nCustomer: Can you ship it overnight? I only have 3 pills left.\nAgent: Absolutely. Once authorization comes through I'll process overnight shipping at no charge given the medical urgency. You'll get a tracking number by email.\nCustomer: That's a relief. Biscuit can't miss his medication.\nAgent: We'll make sure Biscuit gets what he needs. I'm noting the urgency in the authorization request. Is there a best number to reach you if we need anything?\nCustomer: My cell, 555-0244.\nAgent: Got it. We'll be in touch as soon as we hear from Riverside. Anything else?\nCustomer: No, thank you so much Olivia.\nAgent: Of course — Biscuit is in good hands!",
+  "metadata": {
+    "duration": 224,
+    "agent_id": "AGT-0068",
+    "customer_id": "CUST-3312",
+    "call_date": "2024-01-16"
+  }
+}
